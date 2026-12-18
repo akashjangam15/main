@@ -66,6 +66,7 @@ reports key names only.
 | ANALYTICS_DURABLE_PATH | string |  |  | Path for durable analytics logs | no | no |
 | ANALYTICS_EXPORT_TOKEN_REQUIRED | string |  |  | Require export token for analytics data export | yes | no |
 | ANALYTICS_MAX_EVENT_BYTES | string |  |  | Maximum size of an analytics event in bytes | no | no |
+| ANALYTICS_MAX_IMPORT_BYTES | string |  |  | Maximum decompressed size of a compressed analytics log import in bytes | no | no |
 | ANALYTICS_MAX_LOG_ENTRIES | string |  |  | Maximum number of log entries per analytics request | no | no |
 | ANALYTICS_PERSISTENCE_ENABLED | string |  |  | Enable or disable analytics persistence to durable storage | no | no |
 | ANALYTICS_ROLLOUT | string | RolloutPhase.SHADOW |  | Analytics rollout phase (off, shadow, canary, full) | no | no |
